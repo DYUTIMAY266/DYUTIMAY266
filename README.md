@@ -1,6 +1,6 @@
 # Dyutimay Satapathy
-**AI/ML Engineer** â€” Bhubaneswar, India  
-Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python backends (LangGraph, PyTorch, FastAPI, SQL)
+**AI/ML Engineer** ??" Bhubaneswar, India  
+Stateful multi-agent systems ??? RAG pipelines ??? Production Python backends (LangGraph, PyTorch, FastAPI, SQL)
 
 ---
 
@@ -8,7 +8,7 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 | Repo | Description | Stack |
 |------|-------------|-------|
-| [`autonomous-content-engine`](https://github.com/DYUTIMAY266/autonomous-content-engine) | Autonomous researchâ†’draft pipeline with LangGraph, deterministic anti-slop gates, LinkedIn/X publishers, SQLite ledger, 155 tests, CI | Python, LangGraph, Pydantic v2, SQLite, uv, Ruff |
+| [`autonomous-content-engine`](https://github.com/DYUTIMAY266/autonomous-content-engine) | Autonomous research??'draft pipeline with LangGraph, deterministic anti-slop gates, LinkedIn/X publishers, SQLite ledger, 155 tests, CI | Python, LangGraph, Pydantic v2, SQLite, uv, Ruff |
 | [`Deep-Cognitive-Agent-Framework`](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework) | Multi-agent cognitive framework built with LangGraph and Qwen2.5-7B for task decomposition, planning, and autonomous execution | Python, LangGraph, Qwen2.5-7B, pytest |
 
 ---
@@ -21,7 +21,7 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 ---
 
-## ¸ Technical Stack
+## ?? Technical Stack
 
 **AI/ML & Agentic Systems**  
 `Python`, `LangGraph`, `RAG (FAISS, Chroma)`, `PyTorch`, `TensorFlow`, `scikit-learn`, `Pydantic v2`, `FastAPI`, `SQL`, `AWS`, `Azure DevOps`, `uv`, `Pytest`, `Ruff`
@@ -31,6 +31,6 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 ---
 
-## — Links
+## - Links
 - GitHub: [github.com/DYUTIMAY266](https://github.com/DYUTIMAY266)
 - LinkedIn: [linkedin.com/in/dyutimay-satapathy-649176246](https://www.linkedin.com/in/dyutimay-satapathy-649176246/)
