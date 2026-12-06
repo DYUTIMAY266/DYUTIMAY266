@@ -1,36 +1,15 @@
 # Dyutimay Satapathy
-**AI/ML Engineer** ??" Bhubaneswar, India  
-Stateful multi-agent systems ??? RAG pipelines ??? Production Python backends (LangGraph, PyTorch, FastAPI, SQL)
 
----
+AI/ML Engineer · Multi-Agent Systems · RAG · Python / FastAPI
 
-##  Flagship Projects (AI/ML & Agentic Systems)
+## Flagship Project
+- **[Deep-Cognitive-Agent-Framework](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework)** — LangGraph multi-agent orchestration with native Gemini 3 tool-calling (`ChatGoogleGenerativeAI`), OpenAI-compatible provider routing (Groq, Ollama, custom endpoints), Tavily web search, virtual filesystem, 71 passing pytest unit tests, and GitHub Actions CI (`ruff`, `pytest`, `bandit`, `pip-audit`).
 
-| Repo | Description | Stack |
-|------|-------------|-------|
-| [`autonomous-content-engine`](https://github.com/DYUTIMAY266/autonomous-content-engine) | Autonomous research??'draft pipeline with LangGraph, deterministic anti-slop gates, LinkedIn/X publishers, SQLite ledger, 155 tests, CI | Python, LangGraph, Pydantic v2, SQLite, uv, Ruff |
-| [`Deep-Cognitive-Agent-Framework`](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework) | Multi-agent cognitive framework built with LangGraph and Qwen2.5-7B for task decomposition, planning, and autonomous execution | Python, LangGraph, Qwen2.5-7B, pytest |
+## Core Stack
+- **AI / ML:** Python, LangGraph, LangChain, PyTorch, TensorFlow, scikit-learn, RAG, FAISS, Chroma, Pydantic, Hugging Face
+- **Backend & Cloud:** FastAPI, Flask, SQL (MySQL, SQL Server), AWS, Azure DevOps, GitHub Actions, Git
+- **BI & Visualization:** Power BI, Tableau, Excel
 
----
-
-##  BI & Data Visualization
-
-| Repo | Description | Stack |
-|------|-------------|-------|
-| [`customer-risk-scoring-model`](https://github.com/DYUTIMAY266/customer-risk-scoring-model) | Customer risk scoring and onboarding pipeline on the 6.3M-row PaySim dataset using MinMaxScaler weighted tiering and ground-truth fraud validation | Python, Pandas, scikit-learn, Matplotlib, Seaborn |
-
----
-
-## ?? Technical Stack
-
-**AI/ML & Agentic Systems**  
-`Python`, `LangGraph`, `RAG (FAISS, Chroma)`, `PyTorch`, `TensorFlow`, `scikit-learn`, `Pydantic v2`, `FastAPI`, `SQL`, `AWS`, `Azure DevOps`, `uv`, `Pytest`, `Ruff`
-
-**BI & Data Visualization**  
-`Power BI`, `Tableau`, aExcel`
-
----
-
-## - Links
-- GitHub: [github.com/DYUTIMAY266](https://github.com/DYUTIMAY266)
-- LinkedIn: [linkedin.com/in/dyutimay-satapathy-649176246](https://www.linkedin.com/in/dyutimay-satapathy-649176246/)
+## Links
+- GitHub: https://github.com/DYUTIMAY266
+- LinkedIn: https://www.linkedin.com/in/dyutimay-satapathy-649176246/
