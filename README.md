@@ -4,7 +4,7 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 ---
 
-## ðŸ—ï¸ Flagship Projects (AI/ML & Agentic Systems)
+##  Flagship Projects (AI/ML & Agentic Systems)
 
 | Repo | Description | Stack |
 |------|-------------|-------|
@@ -13,7 +13,7 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 ---
 
-## ðŸ“Š BI & Data Visualization
+##  BI & Data Visualization
 
 | Repo | Description | Stack |
 |------|-------------|-------|
@@ -21,7 +21,7 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 ---
 
-## ðŸ› ï¸ Technical Stack
+## ¸ Technical Stack
 
 **AI/ML & Agentic Systems**  
 `Python`, `LangGraph`, `RAG (FAISS, Chroma)`, `PyTorch`, `TensorFlow`, `scikit-learn`, `Pydantic v2`, `FastAPI`, `SQL`, `AWS`, `Azure DevOps`, `uv`, `Pytest`, `Ruff`
@@ -31,6 +31,6 @@ Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python bac
 
 ---
 
-## ðŸ”— Links
+## — Links
 - GitHub: [github.com/DYUTIMAY266](https://github.com/DYUTIMAY266)
 - LinkedIn: [linkedin.com/in/dyutimay-satapathy-649176246](https://www.linkedin.com/in/dyutimay-satapathy-649176246/)
