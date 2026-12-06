@@ -1,6 +1,6 @@
 # Dyutimay Satapathy
 
-AI/ML Engineer · Multi-Agent Systems · RAG · Python / FastAPI
+AI/ML Engineer building multi-agent systems with LangGraph, RAG, and Python/FastAPI. Ex-AI Engineer Intern @ Infosys.
 
 ## Flagship Project
 - **[Deep-Cognitive-Agent-Framework](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework)** — LangGraph multi-agent orchestration with native Gemini 3 tool-calling (`ChatGoogleGenerativeAI`), OpenAI-compatible provider routing (Groq, Ollama, custom endpoints), Tavily web search, virtual filesystem, 71 passing pytest unit tests, and GitHub Actions CI (`ruff`, `pytest`, `bandit`, `pip-audit`).
