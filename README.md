@@ -1,30 +1,36 @@
-# 👋 Hi, I'm Dyutimay Satapathy (@DYUTIMAY266)
+# Dyutimay Satapathy
+**AI/ML Engineer** â€” Bhubaneswar, India  
+Stateful multi-agent systems â€¢ RAG pipelines â€¢ Production Python backends (LangGraph, PyTorch, FastAPI, SQL)
 
-🚀 **Generative AI & Data Engineer | Architecting Autonomous Multi-Agent Systems**
+---
 
-I am an AI/ML Engineer passionate about translating complex algorithmic challenges into production-ready, enterprise-grade solutions. I specialize in designing stateful, autonomous LLM orchestration frameworks, optimizing machine learning pipelines, and transforming raw data into actionable business intelligence.
+## ðŸ—ï¸ Flagship Projects (AI/ML & Agentic Systems)
 
-### 🔭 What I'm currently working on
-* **Agentic AI Frameworks:** Architecting the **Deep Cognitive Agent Framework (DCAF)**, an event-driven, multi-agent state machine built with LangGraph and Hugging Face Serverless Inference.
-* **Machine Learning:** Engineering robust supervised ML pipelines (scikit-learn, Pandas) for predictive analytics and feature importance extraction.
-* **Business Intelligence:** Designing dynamic, data-driven dashboards and cleaning large-scale datasets to optimize logistics and decision-making.
+| Repo | Description | Stack |
+|------|-------------|-------|
+| [`autonomous-content-engine`](https://github.com/DYUTIMAY266/autonomous-content-engine) | Autonomous researchâ†’draft pipeline with LangGraph, deterministic anti-slop gates, LinkedIn/X publishers, SQLite ledger, 155 tests, CI | Python, LangGraph, Pydantic v2, SQLite, uv, Ruff |
+| [`Deep-Cognitive-Agent-Framework`](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework) | Multi-agent cognitive framework built with LangGraph and Qwen2.5-7B for task decomposition, planning, and autonomous execution | Python, LangGraph, Qwen2.5-7B, pytest |
 
-### 🛠️ Tech Stack & Tools
-* **GenAI & Orchestration:** LangGraph, LangChain, Hugging Face, Qwen, Pydantic, Tavily API
-* **Machine Learning:** Python, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
-* **Data Engineering & DB:** SQL, MySQL, SQL Server
-* **Business Intelligence:** Power BI, Tableau, DAX, Power Query
-* **DevOps & Tools:** Git, Jupyter Notebook, VS Code
+---
 
-### 💞️ Let's Collaborate!
-I am actively looking to collaborate on:
-* Open-source Generative AI and Multi-Agent orchestration projects.
-* Data engineering pipelines and advanced BI dashboards.
-* Cost-optimized, open-weight LLM deployments.
+## ðŸ“Š BI & Data Visualization
 
-### 📫 Let's Connect
-* **Email:** dyutimay26@gmail.com
-* **LinkedIn:** [linkedin.com/in/dyutimay-satapathy](https://www.linkedin.com/in/dyutimay-satapathy-649176246/)
-* **Portfolio:** Check out my pinned repositories below!
+| Repo | Description | Stack |
+|------|-------------|-------|
+| [`customer-risk-scoring-model`](https://github.com/DYUTIMAY266/customer-risk-scoring-model) | Customer risk scoring and onboarding pipeline on the 6.3M-row PaySim dataset using MinMaxScaler weighted tiering and ground-truth fraud validation | Python, Pandas, scikit-learn, Matplotlib, Seaborn |
 
-⚡ *Engineering Philosophy: An LLM without deterministic guardrails and tools is just a text predictor.*
+---
+
+## ðŸ› ï¸ Technical Stack
+
+**AI/ML & Agentic Systems**  
+`Python`, `LangGraph`, `RAG (FAISS, Chroma)`, `PyTorch`, `TensorFlow`, `scikit-learn`, `Pydantic v2`, `FastAPI`, `SQL`, `AWS`, `Azure DevOps`, `uv`, `Pytest`, `Ruff`
+
+**BI & Data Visualization**  
+`Power BI`, `Tableau`, aExcel`
+
+---
+
+## ðŸ”— Links
+- GitHub: [github.com/DYUTIMAY266](https://github.com/DYUTIMAY266)
+- LinkedIn: [linkedin.com/in/dyutimay-satapathy-649176246](https://www.linkedin.com/in/dyutimay-satapathy-649176246/)
