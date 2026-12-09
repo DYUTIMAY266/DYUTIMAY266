@@ -1,15 +1,16 @@
 # Dyutimay Satapathy
 
-AI/ML Engineer building multi-agent systems with LangGraph, RAG, and Python/FastAPI. Ex-AI Engineer Intern @ Infosys.
+AI/ML Engineer focused on stateful Python agent systems, deterministic validation pipelines, and reproducible ML tooling. Former AI Engineer Intern at Infosys.
 
-## Flagship Project
-- **[Deep-Cognitive-Agent-Framework](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework)** — LangGraph multi-agent orchestration with native Gemini 3 tool-calling (`ChatGoogleGenerativeAI`), OpenAI-compatible provider routing (Groq, Ollama, custom endpoints), Tavily web search, virtual filesystem, 71 passing pytest unit tests, and GitHub Actions CI (`ruff`, `pytest`, `bandit`, `pip-audit`).
+## Selected Repositories
+- [Deep-Cognitive-Agent-Framework](https://github.com/DYUTIMAY266/Deep-Cognitive-Agent-Framework): Stateful LangGraph multi-agent orchestrator with provider-agnostic tool routing, virtual workspace isolation, and automated security/test CI (`ruff`, `pytest`, `bandit`, `pip-audit`).
+- [autonomous-content-engine](https://github.com/DYUTIMAY266/autonomous-content-engine): LangGraph research-to-draft pipeline with keyless ingestion, SQLite persistence, and deterministic schema and citation gates.
 
-## Core Stack
-- **AI / ML:** Python, LangGraph, LangChain, PyTorch, TensorFlow, scikit-learn, RAG, FAISS, Chroma, Pydantic, Hugging Face
-- **Backend & Cloud:** FastAPI, Flask, SQL (MySQL, SQL Server), AWS, Azure DevOps, GitHub Actions, Git
+## Stack
+- **Languages & Core:** Python, SQL
+- **AI & Data:** LangGraph, Pydantic v2, scikit-learn, pandas, SQLite
+- **Engineering:** pytest, Ruff, GitHub Actions, Git
 - **BI & Visualization:** Power BI, Tableau, Excel
 
 ## Links
-- GitHub: https://github.com/DYUTIMAY266
 - LinkedIn: https://www.linkedin.com/in/dyutimay-satapathy-649176246/
