@@ -27,6 +27,9 @@ Automated multi-agent repository scaffolding and engineering workflow engine.
 - **Architecture:** Scout and Planner LangGraph agents using `GuardrailsConfig` (Pydantic v2), ASCII/length enforcement, bounded exponential backoff, and secret redaction.
 - **Verification:** 54 passing `pytest` tests, 30-case Promptfoo golden dataset (`is-json` schema assertions), and dual-job CI (`lint-test-security` + `promptfoo-evals`).
 
+### [warehouse-sla-auditor](https://github.com/DYUTIMAY266/warehouse-sla-auditor)
+Deterministic Python 3.11+ CLI and Pydantic v2 auditing engine for warehouse dwell times, P95 carrier bottleneck ranking, and clock-skew data quarantine with DataCo/Olist presets (Typer, Pydantic v2, Ruff, Pytest, GitHub Actions).
+
 ---
 
 ## Technical Stack
