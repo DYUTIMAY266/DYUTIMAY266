@@ -28,17 +28,22 @@ LangGraph research-to-draft pipeline for LinkedIn and X content. Ingests keyless
 
 ### [warehouse-sla-auditor](https://github.com/DYUTIMAY266/warehouse-sla-auditor)
 
-Deterministic Python 3.11+ CLI (Typer) and Pydantic v2 engine for auditing warehouse dwell times, ranking carrier P95 bottlenecks, and quarantining clock-skew rows. Includes DataCo and Olist dataset presets and exports Markdown or JSON incident reports.
+Deterministic Python 3.11+ CLI (Typer) and Pydantic v2 engine for auditing warehouse dwell times, ranking carrier P95 bottlenecks, and quarantining clock-skew rows. Includes DataCo and Olist dataset presets, exports Markdown or JSON incident reports, and adds order-grain deduplication and SLA-aware dwell alerts in v1.1.0.
 
 - 12 pytest test functions; latest `main` CI run passed.
+- v1.1.0 verified on the 180,519-row DataCo Supply Chain dataset: collapses 114,767 duplicate line items into 65,752 unique orders.
 - GitHub Actions CI runs Ruff lint/format checks and pytest.
 - MIT licensed.
 
-## Stack used in these repositories
+## AI, ML & Agentic Systems
 
 - Orchestration and evaluation: LangGraph, Promptfoo, OpenAI-compatible endpoints
-- Validation and CLI: Pydantic v2, Typer, Python 3.11+
+- Validation and guardrails: Pydantic v2, PII/secret redaction, bounded retries
+- Engineering and CI: Python 3.11+, Typer, pytest, Ruff, Bandit, pip-audit, GitHub Actions
 - Storage: SQLite
-- Quality and CI: pytest, Ruff, Bandit, pip-audit, GitHub Actions
+
+## BI & Visualization
+
+- SQL, Power BI, Tableau, Microsoft Excel
 
 Repository statistics and CI status above were verified against the public repositories on 16 December 2026.
